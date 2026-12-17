@@ -1,6 +1,5 @@
 """Coleta repositorios de um usuario do GitHub e gera um relatorio."""
 
-import json
 from pathlib import Path
 
 import pandas as pd
