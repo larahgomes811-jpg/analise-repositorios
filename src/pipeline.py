@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-USUARIO = "seu-usuario-aqui"
+USUARIO = "larahgomes811-jpg"
 RAIZ = Path(__file__).resolve().parent.parent
 
 
